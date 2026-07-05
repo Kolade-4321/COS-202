@@ -23,7 +23,6 @@ A Python application that calculates a student's CGPA by:
 - Accepting grades (A–F)
 - Calculating quality points
 - Computing the CGPA
-- Displaying the class of degree
 
 ## Programming Language
 - Python 3
@@ -31,5 +30,5 @@ A Python application that calculates a student's CGPA by:
 
 ## Purpose
 The purpose of this repository is to document my practical work, improve my Python programming skills, and serve as a record of my coursework throughout the semester.
-ah0yyah0
+
 
